@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "2.2.7",
+  "versionCode": 12,
+  "versionName": "2.2.8",
   "minSupportedCode": 1,
-  "apkUrl": "",
-  "releaseNotes": "Initial public update feed. APK download URL will be added when the signed APK is published here.",
-  "releaseNotesGu": "જાહેર અપડેટ ફીડ તૈયાર છે. સહી કરેલી APK અહીં પ્રકાશિત થયા પછી તેની લિંક ઉમેરાશે.",
-  "updatedAt": "2026-12-22T03:20:00Z"
+  "apkUrl": "https://raw.githubusercontent.com/moralprajapati-netizen/life-manager-updates/main/downloads/life-manager-2.2.8.apk",
+  "releaseNotes": "Improved Android APK update delivery and version handling.",
+  "releaseNotesGu": "Android APK અપડેટ ડાઉનલોડ અને વર્ઝન વ્યવસ્થામાં સુધારા.",
+  "updatedAt": "2026-12-22T04:00:00Z"
 }
