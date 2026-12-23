@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "2.3.2",
+  "versionCode": 17,
+  "versionName": "2.3.3",
   "minSupportedCode": 1,
   "apkUrl": "https://github.com/moralprajapati-netizen/life-manager/releases/latest/download/life-manager.apk",
-  "releaseNotes": "App now checks for updates on launch and shows an Update prompt when a newer version is available. Existing data is preserved.",
-  "releaseNotesGu": "એપ ખોલતાં જ નવા વર્ઝન માટે તપાસ થશે અને અપડેટ ઉપલબ્ધ હોય તો Update વિકલ્પ દેખાશે. હાલનો ડેટા સુરક્ષિત રહેશે.",
-  "updatedAt": "2026-12-23T03:47:13Z"
+  "releaseNotes": "Fix update detection with a new Android version code and show the direct Update action.",
+  "releaseNotesGu": "નવા વર્ઝન કોડ સાથે અપડેટ ઓળખવાની સમસ્યા સુધારી અને સીધું Update બટન દર્શાવ્યું.",
+  "updatedAt": "2026-12-23T04:12:00Z"
 }
